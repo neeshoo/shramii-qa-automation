@@ -9,8 +9,10 @@
     "test:list": "playwright test --list",
     "report": "playwright show-report"
   },
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=20"
+  },
   "devDependencies": {
-    "playwright": "1.51.1"
+    "@playwright/test": "1.66.1"
   }
 }

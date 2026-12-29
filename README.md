@@ -6,7 +6,7 @@ Three Playwright login checks for the public Sauce Demo practice shop (`https://
 
 ## Requirements
 
-- Node.js 18 or later (Node.js 22 and Ubuntu 24.04 are used in CI) and npm
+- Node.js 20 or later (Node.js 22 and Ubuntu 24.04 are used in CI) and npm
 - Internet access to Sauce Demo, the npm registry and the Chromium browser download
 
 ## Run locally
@@ -14,7 +14,8 @@ Three Playwright login checks for the public Sauce Demo practice shop (`https://
 Open a terminal in this repository and run:
 
 ```bash
-npm install
+npm ci
+npm audit --audit-level=high
 npx playwright install chromium
 npm test
 ```
@@ -35,10 +36,10 @@ Both rejected cases also verify that the browser remains on the login page. Play
 
 ## GitHub Actions
 
-The `Sauce Demo login tests` workflow runs on changes pushed to `main` and can also be run manually in the Actions tab. Open the run to view results and download the `playwright-report` artifact. The workflow executes the same commands described above. Playwright retains screenshots and traces on failures.
+The `Sauce Demo login tests` workflow runs on changes pushed to `main` and can also be run manually in the Actions tab. Open the run to view results and download the `playwright-report` artifact. The workflow installs the locked dependency tree using `npm ci`, audits it, installs Chromium, and runs the same three tests described above. `@playwright/test` is pinned to 1.66.1 and `package-lock.json` is committed for reproducible dependency installation. Playwright retains screenshots and traces on failures.
 
 ## Verification and AI usage
 
-The login behaviors and rejection messages were observed on the practice shop in desktop browser testing. The three test cases are also inspected by the Playwright test discovery command. Refer to the latest GitHub Actions run for the actual automated test result; test discovery alone is not a successful automated run.
+The login behaviors and rejection messages were observed on the practice shop during AI-assisted desktop browser testing. Refer to the latest GitHub Actions job log and HTML report for the actual automated execution result. To verify on your own machine, run `npm test` after installing dependencies and Chromium; capture the real terminal output showing the pass count. Test discovery alone is not an executed test run. A candidate-local run is not claimed unless actually performed.
 
 AI assisted the test script, assertions, setup documentation, and browser verification. The candidate performed the separate mobile testing for Task 3.

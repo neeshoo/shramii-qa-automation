@@ -1,4 +1,4 @@
-const { test, expect } = require('playwright/test');
+const { test, expect } = require('@playwright/test');
 
 // These are public practice credentials displayed on Sauce Demo's login page.
 const VALID_PASSWORD = 'secret_sauce';
