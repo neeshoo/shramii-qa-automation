@@ -6,7 +6,7 @@ Three Playwright login checks for the public Sauce Demo practice shop (`https://
 
 ## Requirements
 
-- Node.js 18 or later (Node.js 22 is used in CI) and npm
+- Node.js 18 or later (Node.js 22 and Ubuntu 24.04 are used in CI) and npm
 - Internet access to Sauce Demo, the npm registry and the Chromium browser download
 
 ## Run locally
