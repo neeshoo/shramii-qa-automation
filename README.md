@@ -55,4 +55,4 @@ Four additional AI-assisted tests in `tests/shopping.spec.js` cover:
 | SHOP-03 | Complete checkout | Order confirmation is displayed for synthetic customer details |
 | SHOP-04 | Logout | Login page returns and inventory access is denied |
 
-The suite now contains seven test cases. These four new tests are not part of the original submitted assignment. Their execution status must be checked in [GitHub Actions](https://github.com/neeshoo/shramii-qa-automation/actions); the original three-test result does not establish that the expanded suite passes.
+The suite now contains seven test cases. These four new tests are not part of the original submitted assignment. The expanded suite passed all seven tests in 5.2 seconds in the [verified CI run on 31 December 2026](https://github.com/neeshoo/shramii-qa-automation/actions/runs/52911099832). Later runs should be checked separately.
