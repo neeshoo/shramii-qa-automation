@@ -1,4 +1,4 @@
-name: Sauce Demo login tests
+name: Sauce Demo UI tests
 on:
   push:
     branches: [main]
@@ -21,7 +21,7 @@ jobs:
         run: npm audit --audit-level=high
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
-      - name: Run all three login tests
+      - name: Run Playwright UI tests
         run: npm test
       - name: Save HTML test report
         if: always()
